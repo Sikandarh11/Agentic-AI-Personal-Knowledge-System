@@ -1,5 +1,7 @@
 import sqlite3
 
+import utils.transport
+import utils.session
 conn = sqlite3.connect("app.db")
 cur = conn.cursor()
 
